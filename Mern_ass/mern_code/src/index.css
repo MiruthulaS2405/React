@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(249, 222, 206);
+}
+
+.card_container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.cards{
+    border: 1px solid rgb(10, 10, 10);
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgba(33, 32, 32, 0.3);
+    padding: 20px;
+    margin: 20px;
+    display: inline-block;
+    width: 250px;
+    height: 420px;
+    background-color: rgba(233, 243, 246, 0.807);
+    box-sizing: border-box;
+}
+
+.cards .card_image{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid rgba(119, 109, 109, 0.53);
+}
+
+.cards .card_price{
+    font-weight: bold;
+    color: rgb(34, 40, 34);
+    font-size: 18px;
+}
+
+.cards .card_desc{
+    font-size: 15px;
+    color: rgb(34, 40, 34);
+}
